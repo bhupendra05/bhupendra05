@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-02T23:35:56.056630+00:00",
+ "generated_at": "2026-12-04T02:42:18.756090+00:00",
  "login": "bhupendra05",
- "tagline": "Shipped in public. Tested before it's called done.",
+ "tagline": "126+ repos \u2014 every one open, every one real.",
  "totals": {
   "stars": 26,
   "commits": 31,
   "repos": 174,
   "prs": 4,
-  "followers": 190,
+  "followers": 194,
   "top_lang": "Python",
   "watchers": 1,
   "recruits": 16,
@@ -99,7 +99,10 @@
   }
  ],
  "new_followers": [
-  "marcoscamposbhargo"
+  "adityabokde2007",
+  "haikaly89",
+  "openwong2kim",
+  "vitaliythefounder"
  ],
  "new_watchers": [],
  "first_seen": {
@@ -410,14 +413,13 @@
   "inii-sayaa": "2026-11-26",
   "kpopdev": "2026-11-30",
   "AetherAi4": "2026-12-01",
-  "marcoscamposbhargo": "2026-12-02"
+  "marcoscamposbhargo": "2026-12-02",
+  "vitaliythefounder": "2026-12-04",
+  "adityabokde2007": "2026-12-04",
+  "haikaly89": "2026-12-04",
+  "openwong2kim": "2026-12-04"
  },
  "traffic_series": [
-  {
-   "date": "2026-09-03",
-   "clones": 1071,
-   "views": 52
-  },
   {
    "date": "2026-09-04",
    "clones": 1071,
@@ -860,6 +862,11 @@
   },
   {
    "date": "2026-12-02",
+   "clones": 1071,
+   "views": 52
+  },
+  {
+   "date": "2026-12-04",
    "clones": 1071,
    "views": 52
   }

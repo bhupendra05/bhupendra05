@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-02T23:35:56.055573+00:00",
+ "last_run": "2026-12-04T02:42:18.754962+00:00",
  "followers": [
   "0disoft",
   "1Crazymoney",
@@ -84,6 +84,7 @@
   "YucongDuan",
   "ZhangRui987",
   "aayush0325",
+  "adityabokde2007",
   "ak47akshaykulkarni",
   "aleoviedo071298",
   "alhermann",
@@ -118,6 +119,7 @@
   "gamerhackuz",
   "glanjos27-dev",
   "gubidonius",
+  "haikaly89",
   "hamidohgaming-dotcom",
   "hisshanzzz",
   "iataganCursos",
@@ -162,6 +164,7 @@
   "ohmygodduh",
   "ollarethe4k-dotcom",
   "openamer",
+  "openwong2kim",
   "prempalhade3-code",
   "qiluy202-dev",
   "r97221004",
@@ -189,6 +192,7 @@
   "tjwodud04",
   "udaysaai",
   "vardan444",
+  "vitaliythefounder",
   "xiayu1987",
   "yoshi933"
  ],
@@ -503,14 +507,13 @@
   "inii-sayaa": "2026-11-26",
   "kpopdev": "2026-11-30",
   "AetherAi4": "2026-12-01",
-  "marcoscamposbhargo": "2026-12-02"
+  "marcoscamposbhargo": "2026-12-02",
+  "vitaliythefounder": "2026-12-04",
+  "adityabokde2007": "2026-12-04",
+  "haikaly89": "2026-12-04",
+  "openwong2kim": "2026-12-04"
  },
  "traffic_series": [
-  {
-   "date": "2026-09-03",
-   "clones": 1071,
-   "views": 52
-  },
   {
    "date": "2026-09-04",
    "clones": 1071,
@@ -953,6 +956,11 @@
   },
   {
    "date": "2026-12-02",
+   "clones": 1071,
+   "views": 52
+  },
+  {
+   "date": "2026-12-04",
    "clones": 1071,
    "views": 52
   }
