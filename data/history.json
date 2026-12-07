@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-06T09:41:17.043802+00:00",
+ "last_run": "2026-12-07T10:47:21.406069+00:00",
  "followers": [
   "0disoft",
   "1Crazymoney",
@@ -57,6 +57,7 @@
   "Nai64",
   "Nando-suka",
   "NomanRafique01",
+  "NotAFlightRisk",
   "NullEntity001",
   "ORIORIS-FR",
   "OWAIS086-web",
@@ -511,14 +512,10 @@
   "vitaliythefounder": "2026-12-04",
   "adityabokde2007": "2026-12-04",
   "haikaly89": "2026-12-04",
-  "openwong2kim": "2026-12-04"
+  "openwong2kim": "2026-12-04",
+  "NotAFlightRisk": "2026-12-07"
  },
  "traffic_series": [
-  {
-   "date": "2026-09-06",
-   "clones": 1071,
-   "views": 52
-  },
   {
    "date": "2026-09-07",
    "clones": 1071,
@@ -961,6 +958,11 @@
   },
   {
    "date": "2026-12-06",
+   "clones": 1071,
+   "views": 52
+  },
+  {
+   "date": "2026-12-07",
    "clones": 1071,
    "views": 52
   }
