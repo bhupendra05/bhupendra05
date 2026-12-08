@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-07T10:47:21.406069+00:00",
+ "last_run": "2026-12-08T12:37:23.432082+00:00",
  "followers": [
   "0disoft",
   "1Crazymoney",
@@ -62,7 +62,6 @@
   "ORIORIS-FR",
   "OWAIS086-web",
   "SVauna",
-  "Sadra138456",
   "SakunosukeCode",
   "SiyaMathe",
   "SnowLeopard-io",
@@ -517,11 +516,6 @@
  },
  "traffic_series": [
   {
-   "date": "2026-09-07",
-   "clones": 1071,
-   "views": 52
-  },
-  {
    "date": "2026-09-08",
    "clones": 1071,
    "views": 52
@@ -963,6 +957,11 @@
   },
   {
    "date": "2026-12-07",
+   "clones": 1071,
+   "views": 52
+  },
+  {
+   "date": "2026-12-08",
    "clones": 1071,
    "views": 52
   }
