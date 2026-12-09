@@ -1,5 +1,5 @@
 {
- "last_run": "2026-12-08T12:37:23.432082+00:00",
+ "last_run": "2026-12-09T13:58:11.444911+00:00",
  "followers": [
   "0disoft",
   "1Crazymoney",
@@ -104,11 +104,11 @@
   "cchongming",
   "clinton-mwachia",
   "codeinheaven",
+  "cooldev227",
   "danbarc",
   "danofairanks",
   "dbunt1tled",
   "deveguru",
-  "dovvnloading",
   "dragocz95",
   "ejfxgit2025",
   "enak223",
@@ -512,14 +512,10 @@
   "adityabokde2007": "2026-12-04",
   "haikaly89": "2026-12-04",
   "openwong2kim": "2026-12-04",
-  "NotAFlightRisk": "2026-12-07"
+  "NotAFlightRisk": "2026-12-07",
+  "cooldev227": "2026-12-09"
  },
  "traffic_series": [
-  {
-   "date": "2026-09-08",
-   "clones": 1071,
-   "views": 52
-  },
   {
    "date": "2026-09-09",
    "clones": 1071,
@@ -962,6 +958,11 @@
   },
   {
    "date": "2026-12-08",
+   "clones": 1071,
+   "views": 52
+  },
+  {
+   "date": "2026-12-09",
    "clones": 1071,
    "views": 52
   }
