@@ -1,13 +1,13 @@
 {
- "generated_at": "2026-12-30T08:49:59.637405+00:00",
+ "generated_at": "2026-12-31T08:48:52.305953+00:00",
  "login": "bhupendra05",
- "tagline": "Building the layer autonomous agents run on.",
+ "tagline": "Proven, not promised.",
  "totals": {
   "stars": 26,
   "commits": 30,
   "repos": 174,
   "prs": 4,
-  "followers": 196,
+  "followers": 198,
   "top_lang": "Python",
   "watchers": 1,
   "recruits": 16,
@@ -98,7 +98,10 @@
    "at": "2026-05-29T13:25:54Z"
   }
  ],
- "new_followers": [],
+ "new_followers": [
+  "Alessandro624",
+  "ssghost"
+ ],
  "new_watchers": [],
  "first_seen": {
   "yunawyner": "2026-07-05",
@@ -424,14 +427,11 @@
   "argszero": "2026-12-19",
   "Ibrfra0812": "2026-12-25",
   "aliasgharebrahimi": "2026-12-26",
-  "NHTanvir": "2026-12-27"
+  "NHTanvir": "2026-12-27",
+  "Alessandro624": "2026-12-31",
+  "ssghost": "2026-12-31"
  },
  "traffic_series": [
-  {
-   "date": "2026-09-30",
-   "clones": 1071,
-   "views": 52
-  },
   {
    "date": "2026-10-01",
    "clones": 1071,
@@ -874,6 +874,11 @@
   },
   {
    "date": "2026-12-30",
+   "clones": 1071,
+   "views": 52
+  },
+  {
+   "date": "2026-12-31",
    "clones": 1071,
    "views": 52
   }
